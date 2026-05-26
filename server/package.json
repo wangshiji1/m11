@@ -1,0 +1,16 @@
+{
+  "name": "vibration-monitor-server",
+  "version": "1.0.0",
+  "description": "车间振动数据采集与展示系统 - 后端服务",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "axios": "^1.16.1",
+    "better-sqlite3": "^11.3.0",
+    "cors": "^2.8.5",
+    "express": "^4.18.2"
+  }
+}
